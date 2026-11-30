@@ -25,6 +25,7 @@ Abaixo você encontra um material com o fluxo oficial para integração com a RN
 ### Roteiro
 
 *  [ *Abstract* ](abstract.md): Introdução e resumo deste guia, em inglês. *Introduction and summary of this guide, in English.* 
+*  [Lives](lives.md): Lives com orientações técnicas e negociais sobre o RIRA. 
 *  [Credenciamento](credenciamento.md): Saiba qual é o processo e requisitos a serem seguidos por um estabelecimento de saúde para a integração com a RNDS. 
 *  [Integração](integracao.md): Define as operações a serem atendidas para integração com a RNDS. 
 *  [Modelo de Informação](mi.md): Define o Modelo de Informação (MI) do RIRA. 

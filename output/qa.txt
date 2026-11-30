@@ -1,9 +1,9 @@
 RIRARNDSIG : Validation Results
 =========================================
 
-err = 25, warn = 0, info = 0, broken links = 0
-IG Publisher Version: 3.0.5
-Generated Wed Nov 25 09:54:09 BRT 2026. FHIR version 4.0.1 for br.gov.saude.rira.fhir#1.0.0 (canonical = http://fhir.saude.gov.br/rira)
+err = 29, warn = 0, info = 0, broken links = 0
+IG Publisher Version: 3.0.8
+Generated Mon Nov 30 10:23:56 BRT 2026. FHIR version 4.0.1 for br.gov.saude.rira.fhir#1.0.0 (canonical = http://fhir.saude.gov.br/rira)
  Build Errors : 0 / 0 / 0
  /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_com_ciap_sucesso : 3 / 3 / 4
  /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_com_cid_sucesso : 3 / 3 / 4
@@ -12,7 +12,7 @@ Generated Wed Nov 25 09:54:09 BRT 2026. FHIR version 4.0.1 for br.gov.saude.rira
  /home/igor/rira-ig/input/examples/exemplo_RIRA_pendente_com_ciap_sucesso : 3 / 3 / 4
  /home/igor/rira-ig/input/examples/exemplo_RIRA_posterior_2025_com_ciap_sucesso : 3 / 3 / 4
  /home/igor/rira-ig/input/examples/exemplo_RIRA_posterior_2025_com_cid_sucesso : 3 / 3 / 4
- /home/igor/rira-ig/input/myig : 0 / 0 / 2
+ /home/igor/rira-ig/input/myig : 4 / 0 / 2
  /home/igor/rira-ig/input/resources/CodeSystem-BRCBHPMTUSS : 0 / 1 / 1
  /home/igor/rira-ig/input/resources/CodeSystem-BRCBO : 0 / 1 / 3
  /home/igor/rira-ig/input/resources/CodeSystem-BRCIAP2 : 0 / 1 / 1
@@ -98,6 +98,10 @@ ERROR: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.sect
 
 
 == input/myig.xml ==
+ERROR: ImplementationGuide/br.gov.saude.rira.fhir: ImplementationGuide.definition.extension[9].extension[0].value.ofType(code): Não foi possível determinar o URI do sistema para o código 'path-image-source' no ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ERROR: ImplementationGuide/br.gov.saude.rira.fhir: ImplementationGuide.definition.extension[9].extension[0].value.ofType(code): O valor fornecido ('path-image-source') não foi encontrado no conjunto de valores 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0) e é necessário um código deste conjunto de valores  (error message = Não foi possível determinar o URI do sistema para o código 'path-image-source' no ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
+ERROR: ImplementationGuide/br.gov.saude.rira.fhir: ImplementationGuide.definition.extension[10].extension[0].value.ofType(code): Não foi possível determinar o URI do sistema para o código 'path-image-source' no ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ERROR: ImplementationGuide/br.gov.saude.rira.fhir: ImplementationGuide.definition.extension[10].extension[0].value.ofType(code): O valor fornecido ('path-image-source') não foi encontrado no conjunto de valores 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0) e é necessário um código deste conjunto de valores  (error message = Não foi possível determinar o URI do sistema para o código 'path-image-source' no ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
 
 
 == input/resources/CodeSystem-BRCBHPMTUSS.xml ==

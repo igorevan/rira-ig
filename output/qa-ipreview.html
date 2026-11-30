@@ -98,7 +98,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
           Pacote br.gov.saude.rira.fhir#1.0.0 baseado em FHIR 4.0.1.
           Gerado 
   
-    2026-11-25
+    2026-11-30
   
 
           
@@ -125,6 +125,94 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
              
                 Creative Commons 0
          (        <a href="pt-BR/searchform.html">src</a>
+)
+      </li>
+      <li>
+  // 1650a2f0-7611-4def-b66e-9c3e6ef9abf6
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRAgendamentoRegulacaoAssistencialMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRAgendamentoRegulacaoAssistencial-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // 1650a2f0-7611-4def-b66e-9c3e6ef9abf6
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRProblemaDiagnosticoMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRProblemaDiagnostico-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // 1650a2f0-7611-4def-b66e-9c3e6ef9abf6
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRRegulacaoAssistencialMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRRegulacaoAssistencial-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // 1650a2f0-7611-4def-b66e-9c3e6ef9abf6
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRRequisicaoRegulacaoAssistencialMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRRequisicaoRegulacaoAssistencial-mappings.html">src</a>
 )
       </li>
       <li>
@@ -258,8 +346,8 @@ More than 20 uses of &copy;, &reg;, (R), (TM) or (C) on pt-BR/CodeSystem-BRCBHPM
           Pacote br.gov.saude.rira.fhir#1.0.0 baseado em           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Gerado 
-            <span title="2026-11-25 09:52:00 -0300">
-    2026-11-25
+            <span title="2026-11-30 10:21:00 -0300">
+    2026-11-30
   </span>
 
 
@@ -279,13 +367,26 @@ More than 20 uses of &copy;, &reg;, (R), (TM) or (C) on pt-BR/CodeSystem-BRCBHPM
       </tr>
       <tr>
         <td>
+          <a href="pt-BR/StructureDefinition-BRProblemaDiagnostico-definitions.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/conceptdomain">snomed.info</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/conceptdomain">SNOMED CT Concept Domain Binding</a>
+ (sct-concept)
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="pt-BR/StructureDefinition-BRProblemaDiagnostico-mappings.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/conceptdomain">snomed.info</a>
         </td>
         <td>
-          <a href="http://snomed.info/conceptdomain" title="http://snomed.info/conceptdomain">SNOMED CT Concept Domain Binding</a>
+          <a href="http://snomed.info/conceptdomain" title="SNOMED CT Concept Domain Binding">SNOMED CT Concept Domain Binding</a>
+          <a name="sct-concept"> </a>
         </td>
       </tr>
       <tr>
@@ -302,13 +403,26 @@ This is a metadata field from           <a href="http://wiki.ihe.net/index.php?t
       </tr>
       <tr>
         <td>
+          <a href="pt-BR/StructureDefinition-BRRequisicaoRegulacaoAssistencial-definitions.html">web</a>
+        </td>
+        <td>
+          <a href="http://wiki.siframework.org/CQF">wiki.siframework.org</a>
+        </td>
+        <td>
+          <a href="http://wiki.siframework.org/CQF">Quality Improvement and Clinical Knowledge (QUICK)</a>
+ (quick)
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="pt-BR/StructureDefinition-BRRequisicaoRegulacaoAssistencial-mappings.html">web</a>
         </td>
         <td>
-          <a href="http://siframework.org/cqf">siframework.org</a>
+          <a href="http://wiki.siframework.org/CQF">wiki.siframework.org</a>
         </td>
         <td>
-          <a href="http://siframework.org/cqf" title="http://siframework.org/cqf">Quality Improvement and Clinical Knowledge (QUICK)</a>
+          <a href="http://wiki.siframework.org/CQF" title="Quality Improvement and Clinical Knowledge (QUICK)">Quality Improvement and Clinical Knowledge (QUICK)</a>
+          <a name="quick"> </a>
           <span style="float: right">
 <a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a>          </span>
         </td>
@@ -697,6 +811,28 @@ Com essas evidências, o integrador poderá solicitar acesso ao ambiente de prod
         <td>
           <a href="https://mobileapps-prd.saude.gov.br/portal-servicos/files/f3bd659c8c8ae3ee966e575fde27eb58/fb46e2bf9dd140ecfd74424aee49a0a2_jdpiqrqwx.pdf">Link
     para o documento da lista de erros</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="pt-BR/lives.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/live/Vhw-UMVZ1JI?si=EP9nHsd7opXaVGl3">www.youtube.com</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/live/Vhw-UMVZ1JI?si=EP9nHsd7opXaVGl3">Live do RIRA (27/08/2024)</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="pt-BR/lives.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/live/lTY-ZiyQVqs?si=PQqa2CV0ICJpSvwk">www.youtube.com</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/live/lTY-ZiyQVqs?si=PQqa2CV0ICJpSvwk">Live do RIRA (12/12/2025)</a>
         </td>
       </tr>
       <tr>

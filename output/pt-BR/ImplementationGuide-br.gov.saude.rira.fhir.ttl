@@ -19,7 +19,7 @@
   fhir:ImplementationGuide.title [ fhir:value "Guia de Implementação do Registro de Regulação Assistencial (RIRA) da RNDS"] ;
   fhir:ImplementationGuide.status [ fhir:value "active"] ;
   fhir:ImplementationGuide.experimental [ fhir:value "false"^^xsd:boolean] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-11-25T09:52:17-03:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-11-30T10:21:20-03:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Ministério da Saúde do Brasil"] ;
   fhir:ImplementationGuide.contact [
      fhir:index -1 ;
@@ -76,7 +76,7 @@
        fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
      ] ;
      fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
-     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.0" ]
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
   ] ;
   fhir:ImplementationGuide.definition [
      fhir:Element.extension [
@@ -177,6 +177,30 @@
          fhir:index -1 ;
          fhir:Extension.url [ fhir:value "value" ] ;
          fhir:Extension.valueString [ fhir:value "input/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-image-source" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/images-source" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-image-source" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template/images-source" ]
        ] ;
        fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
      ], [
@@ -996,121 +1020,66 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Identificação do tipo do participante envolvido na solicitação." ]
      ] ;
      fhir:ImplementationGuide.definition.page [
-       fhir:Element.extension [
-         fhir:index -1 ;
-         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-         fhir:Extension.valueUrl [ fhir:value "toc.html" ]
-       ] ;
        fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "toc.html" ] ;
        fhir:ImplementationGuide.definition.page.title [ fhir:value "Índice" ] ;
        fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ] ;
        fhir:ImplementationGuide.definition.page.page [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "index.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "index.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Principal" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "abstract.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "abstract.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Abstract" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "credenciamento.html" ]
-         ] ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "lives.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Lives" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "credenciamento.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Credenciamento" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "integracao.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "integracao.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Integração" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "mi.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "mi.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Modelo de Informação" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "mc.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "mc.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Modelo Computacional" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "exemplos.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "exemplos.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Exemplos" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "changes.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "changes.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Histórico de mudanças" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "downloads.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "downloads.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Downloads" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "forms.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "forms.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Feedback" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index -1 ;
-         fhir:Element.extension [
-           fhir:index -1 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name" ] ;
-           fhir:Extension.valueUrl [ fhir:value "suporte.html" ]
-         ] ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "suporte.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Suporte da RNDS" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]

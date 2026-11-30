@@ -32,8 +32,12 @@ The Implementation Guide contains no examples for this extension
 The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+%Note that in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these, whatever you accept here%
 
 # Erros relacionados a versão do validador da RNDS
 %pode falhar ou devolver%
 %restrição falhou%
 %Error in constraint%
+
+# Erros relacionados ao template
+%path-image-source%
