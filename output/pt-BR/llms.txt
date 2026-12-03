@@ -5,6 +5,7 @@
 * [Principal](index.md)
 * [Credenciamento](credenciamento.md)
 * [Modelo Computacional](mc.md)
+* [Histórico de mudanças](history.md)
 * [Downloads](downloads.md)
 * [Suporte da RNDS](suporte.md)
 * [Feedback](forms.md)
@@ -12,7 +13,6 @@
 * [Lives](lives.md)
 * [Integração](integracao.md)
 * [Resumo de Artefatos](artifacts.md)
-* [Histórico de mudanças](changes.md)
 * [Exemplos](exemplos.md)
 * [Modelo de Informação](mi.md)
 
