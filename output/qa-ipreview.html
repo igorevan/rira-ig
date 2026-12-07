@@ -98,7 +98,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
           Pacote br.gov.saude.rira.fhir#1.0.0 baseado em FHIR 4.0.1.
           Gerado 
   
-    2026-12-03
+    2026-12-07
   
 
           
@@ -128,7 +128,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
 )
       </li>
       <li>
-  // 7a36a588-25d4-42b1-a05a-f5590718118c
+  // 3c5954c0-bf26-4372-87f4-94e70abe9c0c
 if (typeof htColToggle === 'undefined') {
   window.htColApply = function(k, show) {
     document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
@@ -150,7 +150,7 @@ document.querySelectorAll('#ctBRAgendamentoRegulacaoAssistencialMo input[data-co
 )
       </li>
       <li>
-  // 7a36a588-25d4-42b1-a05a-f5590718118c
+  // 3c5954c0-bf26-4372-87f4-94e70abe9c0c
 if (typeof htColToggle === 'undefined') {
   window.htColApply = function(k, show) {
     document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
@@ -172,7 +172,7 @@ document.querySelectorAll('#ctBRProblemaDiagnosticoMo input[data-col-toggle]').f
 )
       </li>
       <li>
-  // 7a36a588-25d4-42b1-a05a-f5590718118c
+  // 3c5954c0-bf26-4372-87f4-94e70abe9c0c
 if (typeof htColToggle === 'undefined') {
   window.htColApply = function(k, show) {
     document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
@@ -194,7 +194,7 @@ document.querySelectorAll('#ctBRRegulacaoAssistencialMo input[data-col-toggle]')
 )
       </li>
       <li>
-  // 7a36a588-25d4-42b1-a05a-f5590718118c
+  // 3c5954c0-bf26-4372-87f4-94e70abe9c0c
 if (typeof htColToggle === 'undefined') {
   window.htColApply = function(k, show) {
     document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
@@ -346,8 +346,8 @@ More than 20 uses of &copy;, &reg;, (R), (TM) or (C) on pt-BR/CodeSystem-BRCBHPM
           Pacote br.gov.saude.rira.fhir#1.0.0 baseado em           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Gerado 
-            <span title="2026-12-03 11:17:00 -0300">
-    2026-12-03
+            <span title="2026-12-07 11:13:00 -0300">
+    2026-12-07
   </span>
 
 
@@ -791,6 +791,698 @@ A RNDS contribui para a continuidade do cuidado, a vigilância e a gestão em sa
       </tr>
       <tr>
         <td>
+          <a href="pt-BR/index.html">web</a>
+        </td>
+        <td>
+          <a href="https://servicos-datasus.saude.gov.br/">servicos-datasus.saude.gov.br</a>
+        </td>
+        <td>
+
+              <title id="title">Fluxograma de Integração com a RNDS</title>
+
+              <desc id="desc">Fluxograma com três fases: preparação, homologação e produção. Inclui decisões sobre a liberação de
+      credenciais e o sucesso dos testes, com retornos para acompanhamento e correção. Os blocos do Portal de Serviços e
+      da Central de Atendimento possuem links clicáveis.</desc>
+
+              <defs>
+
+                  <marker refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse" markerHeight="9" markerWidth="9" id="arrow">
+
+                      <path d="M0 0 10 5 0 10Z" fill="#60758A"></path>
+
+      
+            </marker>
+
+                  <marker refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse" markerHeight="9" markerWidth="9" id="return-arrow">
+
+                      <path d="M0 0 10 5 0 10Z" fill="#60758A"></path>
+
+      
+            </marker>
+
+    
+          </defs>
+
+              <style>
+      text {
+        font-family: Arial, 'Liberation Sans', sans-serif
+      }
+
+      a {
+        cursor: pointer
+      }
+
+      a:hover .link-text {
+        text-decoration: underline
+      }
+
+      a:focus rect {
+        stroke: #B88725;
+        stroke-width: 3
+      }
+    </style>
+
+              <rect rx="0" x="0" width="1600" y="0" stroke-width="1.7" fill="#FFFFFF" stroke="none" height="2430"></rect>
+
+              <rect rx="16" x="56" width="1488" y="292" stroke-width="1.7" fill="#F6F9FD" stroke="#E0E7EF" height="278"></rect>
+
+              <rect rx="6" x="80" width="38" y="314" stroke-width="1.7" fill="#1865AC" stroke="none" height="34"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="99" y="338" font-size="18" fill="#FFFFFF">01</text>
+
+              <text font-weight="700" text-anchor="start" x="132" y="338" font-size="21" fill="#1865AC">PREPARAÇÃO</text>
+
+              <rect rx="16" x="56" width="1488" y="586" stroke-width="1.7" fill="#F4FAFA" stroke="#E0E7EF" height="928"></rect>
+
+              <rect rx="6" x="80" width="38" y="608" stroke-width="1.7" fill="#097E87" stroke="none" height="34"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="99" y="632" font-size="18" fill="#FFFFFF">02</text>
+
+              <text font-weight="700" text-anchor="start" x="132" y="632" font-size="21" fill="#097E87">HOMOLOGAÇÃO</text>
+
+              <rect rx="16" x="56" width="1488" y="1530" stroke-width="1.7" fill="#F6F9FD" stroke="#E0E7EF" height="684"></rect>
+
+              <rect rx="6" x="80" width="38" y="1552" stroke-width="1.7" fill="#1865AC" stroke="none" height="34"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="99" y="1576" font-size="18" fill="#FFFFFF">03</text>
+
+              <text font-weight="700" text-anchor="start" x="132" y="1576" font-size="21" fill="#1865AC">PRODUÇÃO</text>
+
+              <rect rx="25" x="820" width="200" y="218" stroke-width="1.7" fill="#183D62" stroke="none" height="50"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="920" y="251" font-size="23" fill="#FFFFFF">Início</text>
+
+              <path marker-end="url(#arrow)" d="M920 268V320" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <a rel="noopener noreferrer" xmlns:xlink="http://www.w3.org/1999/xlink" href="https://servicos-datasus.saude.gov.br/" xlink:href="https://servicos-datasus.saude.gov.br/" aria-label="Acessar o Portal de Serviços do DATASUS" target="_blank">
+
+      <title>Acessar o Portal de Serviços do DATASUS</title>
+      <g id="acessar-portal">
+        <rect rx="8" x="600" width="640" y="320" stroke-width="1.7" fill="#EAF2FB" stroke="#1865AC" height="100"></rect>
+        <text font-weight="700" text-anchor="middle" x="920" y="355" font-size="25" fill="#18344F">Acessar o Portal de
+          Serviços</text>
+      </g>
+      <text font-weight="700" text-anchor="middle" x="920" y="390" font-size="21" fill="#1865AC" class="link-text">https://servicos-datasus.saude.gov.br/</text>
+      <g stroke-linejoin="round" stroke-width="1.8" fill="none" stroke="#1865AC" stroke-linecap="round">
+        <path d="M1200 338h10v10m0-10L1197 351"></path>
+        <path d="M1195 342h-3v15h15v-3"></path>
+      </g>
+    
+          </a>
+
+              <path marker-end="url(#arrow)" d="M920 420V454" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="selecionar-portfolio">
+
+                  <rect rx="8" x="600" width="640" y="454" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="80"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="487" font-size="25" fill="#18344F">Selecionar o portfólio
+        do serviço</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="518" font-size="21" fill="#496077">No menu principal do
+        Portal de Serviços.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 534V620" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="solicitar-homologacao">
+
+                  <rect rx="8" x="600" width="640" y="620" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="653" font-size="25" fill="#18344F">Solicitar acesso para
+        homologação</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="684" font-size="21" fill="#496077">Validar parâmetros de
+        entrada e saída e regras negociais.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 708V752" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="acompanhar-homologacao">
+
+                  <rect rx="8" x="600" width="640" y="752" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="785" font-size="25" fill="#18344F">Acompanhar a
+        solicitação</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="816" font-size="21" fill="#496077">Portal de Serviços →
+        Solicitações</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 840V872" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="decisao-homologacao">
+
+                  <path d="M920 872L1115 950 920 1028 725 950Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="928" font-size="23" fill="#674D1E">Credencial de</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="958" font-size="23" fill="#674D1E">homologação</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="988" font-size="23" fill="#674D1E">liberada?</text>
+
+    
+          </g>
+
+              <rect rx="8" x="150" width="400" y="906" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="941" font-size="22" fill="#18344F">Acompanhar a análise
+      e</text>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="971" font-size="22" fill="#18344F">tratar pendências, se
+      houver</text>
+
+              <path marker-end="url(#return-arrow)" d="M725 950H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="middle" x="638" y="936" font-size="20" fill="#6B7889">Ainda não</text>
+
+              <path marker-end="url(#return-arrow)" d="M150 950H110V796H600" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <path marker-end="url(#arrow)" d="M920 1028V1072" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="start" x="949" y="1057" font-size="20" fill="#097E87">Sim</text>
+
+              <g id="executar-testes">
+
+                  <rect rx="8" x="600" width="640" y="1072" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1105" font-size="25" fill="#18344F">Realizar os testes de
+        integração</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="1136" font-size="21" fill="#496077">Utilizar a credencial
+        no ambiente de homologação.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 1160V1192" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="decisao-testes">
+
+                  <path d="M920 1192L1115 1270 920 1348 725 1270Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1263" font-size="23" fill="#674D1E">Testes
+        concluídos</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1293" font-size="23" fill="#674D1E">com sucesso?</text>
+
+    
+          </g>
+
+              <rect rx="8" x="150" width="400" y="1226" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="1261" font-size="22" fill="#18344F">Corrigir a
+      implementação</text>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="1291" font-size="22" fill="#18344F">e preparar novos
+      testes</text>
+
+              <path marker-end="url(#return-arrow)" d="M725 1270H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="middle" x="638" y="1256" font-size="20" fill="#6B7889">Não</text>
+
+              <path marker-end="url(#return-arrow)" d="M150 1270H110V1116H600" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <path marker-end="url(#arrow)" d="M920 1348V1392" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="start" x="949" y="1377" font-size="20" fill="#097E87">Sim</text>
+
+              <g id="salvar-evidencias">
+
+                  <path d="M600 1392H1240V1482Q1080 1502 920 1482T600 1482Z" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87"></path>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1424" font-size="25" fill="#18344F">Salvar as evidências
+        dos testes</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="1452" font-size="21" fill="#496077">Arquivos ou capturas
+        de tela • PDF ou PNG • Até 10 MB</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 1483V1560" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="solicitar-producao">
+
+                  <rect rx="8" x="600" width="640" y="1560" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1593" font-size="25" fill="#18344F">Solicitar acesso para
+        produção</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="1624" font-size="21" fill="#496077">Apresentar as
+        evidências no Portal de Serviços.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 1648V1692" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="acompanhar-producao">
+
+                  <rect rx="8" x="600" width="640" y="1692" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1725" font-size="25" fill="#18344F">Acompanhar a
+        solicitação</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="1756" font-size="21" fill="#496077">Gerenciar Credenciais
+        → Em análise para produção</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 1780V1812" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="decisao-producao">
+
+                  <path d="M920 1812L1115 1890 920 1968 725 1890Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1868" font-size="23" fill="#674D1E">Credencial de</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1898" font-size="23" fill="#674D1E">produção</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1928" font-size="23" fill="#674D1E">liberada?</text>
+
+    
+          </g>
+
+              <rect rx="8" x="150" width="400" y="1846" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="1881" font-size="22" fill="#18344F">Acompanhar a análise
+      e</text>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="1911" font-size="22" fill="#18344F">tratar pendências, se
+      houver</text>
+
+              <path marker-end="url(#return-arrow)" d="M725 1890H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="middle" x="638" y="1876" font-size="20" fill="#6B7889">Ainda não</text>
+
+              <path marker-end="url(#return-arrow)" d="M150 1890H110V1736H600" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <path marker-end="url(#arrow)" d="M920 1968V2012" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="start" x="949" y="1997" font-size="20" fill="#097E87">Sim</text>
+
+              <g id="utilizar-producao">
+
+                  <rect rx="8" x="600" width="640" y="2012" stroke-width="1.7" fill="#EBF6F0" stroke="#287953" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="2045" font-size="25" fill="#18344F">Acessar os serviços em
+        produção</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="2076" font-size="21" fill="#496077">Utilizar a credencial
+        após a aprovação do Ministério da Saúde.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 2100V2144" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <rect rx="25" x="750" width="340" y="2144" stroke-width="1.7" fill="#287953" stroke="none" height="50"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="920" y="2177" font-size="23" fill="#FFFFFF">Integração
+      concluída</text>
+
+              <rect rx="12" x="56" width="1488" y="2240" stroke-width="1.7" fill="#EDF2F8" stroke="none" height="142"></rect>
+
+              <text font-weight="700" text-anchor="start" x="84" y="2275" font-size="17" fill="#4E6680">ORIENTAÇÕES E
+      SUPORTE</text>
+
+              <text font-weight="700" text-anchor="start" x="84" y="2311" font-size="22" fill="#18344F">Manual de apoio para
+      solicitação de credenciais</text>
+
+              <text font-weight="400" text-anchor="start" x="84" y="2342" font-size="20" fill="#496077">Disponível no Portal de
+      Serviços do DATASUS.</text>
+
+              <a rel="noopener noreferrer" xmlns:xlink="http://www.w3.org/1999/xlink" href="https://webatendimento.saude.gov.br/faq/rnds" xlink:href="https://webatendimento.saude.gov.br/faq/rnds" aria-label="Abrir a Central de Atendimento RNDS" target="_blank">
+
+      <title>Abrir a Central de Atendimento RNDS</title>
+      <text font-weight="700" text-anchor="start" x="810" y="2311" font-size="22" fill="#1865AC" class="link-text">Central de Atendimento RNDS</text>
+      <text font-weight="400" text-anchor="start" x="810" y="2342" font-size="20" fill="#1865AC" class="link-text">https://webatendimento.saude.gov.br/faq/rnds</text>
+      <g stroke-linejoin="round" stroke-width="1.8" fill="none" stroke="#1865AC" stroke-linecap="round">
+        <path d="M1477 2294h10v10m0-10L1474 2307"></path>
+        <path d="M1472 2298h-3v15h15v-3"></path>
+      </g>
+    
+          </a>
+
+  
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="pt-BR/index.html">web</a>
+        </td>
+        <td>
+          <a href="https://webatendimento.saude.gov.br/faq/rnds">webatendimento.saude.gov.br</a>
+        </td>
+        <td>
+
+              <title id="title">Fluxograma de Integração com a RNDS</title>
+
+              <desc id="desc">Fluxograma com três fases: preparação, homologação e produção. Inclui decisões sobre a liberação de
+      credenciais e o sucesso dos testes, com retornos para acompanhamento e correção. Os blocos do Portal de Serviços e
+      da Central de Atendimento possuem links clicáveis.</desc>
+
+              <defs>
+
+                  <marker refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse" markerHeight="9" markerWidth="9" id="arrow">
+
+                      <path d="M0 0 10 5 0 10Z" fill="#60758A"></path>
+
+      
+            </marker>
+
+                  <marker refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse" markerHeight="9" markerWidth="9" id="return-arrow">
+
+                      <path d="M0 0 10 5 0 10Z" fill="#60758A"></path>
+
+      
+            </marker>
+
+    
+          </defs>
+
+              <style>
+      text {
+        font-family: Arial, 'Liberation Sans', sans-serif
+      }
+
+      a {
+        cursor: pointer
+      }
+
+      a:hover .link-text {
+        text-decoration: underline
+      }
+
+      a:focus rect {
+        stroke: #B88725;
+        stroke-width: 3
+      }
+    </style>
+
+              <rect rx="0" x="0" width="1600" y="0" stroke-width="1.7" fill="#FFFFFF" stroke="none" height="2430"></rect>
+
+              <rect rx="16" x="56" width="1488" y="292" stroke-width="1.7" fill="#F6F9FD" stroke="#E0E7EF" height="278"></rect>
+
+              <rect rx="6" x="80" width="38" y="314" stroke-width="1.7" fill="#1865AC" stroke="none" height="34"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="99" y="338" font-size="18" fill="#FFFFFF">01</text>
+
+              <text font-weight="700" text-anchor="start" x="132" y="338" font-size="21" fill="#1865AC">PREPARAÇÃO</text>
+
+              <rect rx="16" x="56" width="1488" y="586" stroke-width="1.7" fill="#F4FAFA" stroke="#E0E7EF" height="928"></rect>
+
+              <rect rx="6" x="80" width="38" y="608" stroke-width="1.7" fill="#097E87" stroke="none" height="34"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="99" y="632" font-size="18" fill="#FFFFFF">02</text>
+
+              <text font-weight="700" text-anchor="start" x="132" y="632" font-size="21" fill="#097E87">HOMOLOGAÇÃO</text>
+
+              <rect rx="16" x="56" width="1488" y="1530" stroke-width="1.7" fill="#F6F9FD" stroke="#E0E7EF" height="684"></rect>
+
+              <rect rx="6" x="80" width="38" y="1552" stroke-width="1.7" fill="#1865AC" stroke="none" height="34"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="99" y="1576" font-size="18" fill="#FFFFFF">03</text>
+
+              <text font-weight="700" text-anchor="start" x="132" y="1576" font-size="21" fill="#1865AC">PRODUÇÃO</text>
+
+              <rect rx="25" x="820" width="200" y="218" stroke-width="1.7" fill="#183D62" stroke="none" height="50"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="920" y="251" font-size="23" fill="#FFFFFF">Início</text>
+
+              <path marker-end="url(#arrow)" d="M920 268V320" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <a rel="noopener noreferrer" xmlns:xlink="http://www.w3.org/1999/xlink" href="https://servicos-datasus.saude.gov.br/" xlink:href="https://servicos-datasus.saude.gov.br/" aria-label="Acessar o Portal de Serviços do DATASUS" target="_blank">
+
+      <title>Acessar o Portal de Serviços do DATASUS</title>
+      <g id="acessar-portal">
+        <rect rx="8" x="600" width="640" y="320" stroke-width="1.7" fill="#EAF2FB" stroke="#1865AC" height="100"></rect>
+        <text font-weight="700" text-anchor="middle" x="920" y="355" font-size="25" fill="#18344F">Acessar o Portal de
+          Serviços</text>
+      </g>
+      <text font-weight="700" text-anchor="middle" x="920" y="390" font-size="21" fill="#1865AC" class="link-text">https://servicos-datasus.saude.gov.br/</text>
+      <g stroke-linejoin="round" stroke-width="1.8" fill="none" stroke="#1865AC" stroke-linecap="round">
+        <path d="M1200 338h10v10m0-10L1197 351"></path>
+        <path d="M1195 342h-3v15h15v-3"></path>
+      </g>
+    
+          </a>
+
+              <path marker-end="url(#arrow)" d="M920 420V454" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="selecionar-portfolio">
+
+                  <rect rx="8" x="600" width="640" y="454" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="80"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="487" font-size="25" fill="#18344F">Selecionar o portfólio
+        do serviço</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="518" font-size="21" fill="#496077">No menu principal do
+        Portal de Serviços.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 534V620" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="solicitar-homologacao">
+
+                  <rect rx="8" x="600" width="640" y="620" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="653" font-size="25" fill="#18344F">Solicitar acesso para
+        homologação</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="684" font-size="21" fill="#496077">Validar parâmetros de
+        entrada e saída e regras negociais.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 708V752" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="acompanhar-homologacao">
+
+                  <rect rx="8" x="600" width="640" y="752" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="785" font-size="25" fill="#18344F">Acompanhar a
+        solicitação</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="816" font-size="21" fill="#496077">Portal de Serviços →
+        Solicitações</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 840V872" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="decisao-homologacao">
+
+                  <path d="M920 872L1115 950 920 1028 725 950Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="928" font-size="23" fill="#674D1E">Credencial de</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="958" font-size="23" fill="#674D1E">homologação</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="988" font-size="23" fill="#674D1E">liberada?</text>
+
+    
+          </g>
+
+              <rect rx="8" x="150" width="400" y="906" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="941" font-size="22" fill="#18344F">Acompanhar a análise
+      e</text>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="971" font-size="22" fill="#18344F">tratar pendências, se
+      houver</text>
+
+              <path marker-end="url(#return-arrow)" d="M725 950H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="middle" x="638" y="936" font-size="20" fill="#6B7889">Ainda não</text>
+
+              <path marker-end="url(#return-arrow)" d="M150 950H110V796H600" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <path marker-end="url(#arrow)" d="M920 1028V1072" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="start" x="949" y="1057" font-size="20" fill="#097E87">Sim</text>
+
+              <g id="executar-testes">
+
+                  <rect rx="8" x="600" width="640" y="1072" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1105" font-size="25" fill="#18344F">Realizar os testes de
+        integração</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="1136" font-size="21" fill="#496077">Utilizar a credencial
+        no ambiente de homologação.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 1160V1192" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="decisao-testes">
+
+                  <path d="M920 1192L1115 1270 920 1348 725 1270Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1263" font-size="23" fill="#674D1E">Testes
+        concluídos</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1293" font-size="23" fill="#674D1E">com sucesso?</text>
+
+    
+          </g>
+
+              <rect rx="8" x="150" width="400" y="1226" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="1261" font-size="22" fill="#18344F">Corrigir a
+      implementação</text>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="1291" font-size="22" fill="#18344F">e preparar novos
+      testes</text>
+
+              <path marker-end="url(#return-arrow)" d="M725 1270H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="middle" x="638" y="1256" font-size="20" fill="#6B7889">Não</text>
+
+              <path marker-end="url(#return-arrow)" d="M150 1270H110V1116H600" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <path marker-end="url(#arrow)" d="M920 1348V1392" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="start" x="949" y="1377" font-size="20" fill="#097E87">Sim</text>
+
+              <g id="salvar-evidencias">
+
+                  <path d="M600 1392H1240V1482Q1080 1502 920 1482T600 1482Z" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87"></path>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1424" font-size="25" fill="#18344F">Salvar as evidências
+        dos testes</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="1452" font-size="21" fill="#496077">Arquivos ou capturas
+        de tela • PDF ou PNG • Até 10 MB</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 1483V1560" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="solicitar-producao">
+
+                  <rect rx="8" x="600" width="640" y="1560" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1593" font-size="25" fill="#18344F">Solicitar acesso para
+        produção</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="1624" font-size="21" fill="#496077">Apresentar as
+        evidências no Portal de Serviços.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 1648V1692" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="acompanhar-producao">
+
+                  <rect rx="8" x="600" width="640" y="1692" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1725" font-size="25" fill="#18344F">Acompanhar a
+        solicitação</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="1756" font-size="21" fill="#496077">Gerenciar Credenciais
+        → Em análise para produção</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 1780V1812" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <g id="decisao-producao">
+
+                  <path d="M920 1812L1115 1890 920 1968 725 1890Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1868" font-size="23" fill="#674D1E">Credencial de</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1898" font-size="23" fill="#674D1E">produção</text>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="1928" font-size="23" fill="#674D1E">liberada?</text>
+
+    
+          </g>
+
+              <rect rx="8" x="150" width="400" y="1846" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="1881" font-size="22" fill="#18344F">Acompanhar a análise
+      e</text>
+
+              <text font-weight="400" text-anchor="middle" x="350" y="1911" font-size="22" fill="#18344F">tratar pendências, se
+      houver</text>
+
+              <path marker-end="url(#return-arrow)" d="M725 1890H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="middle" x="638" y="1876" font-size="20" fill="#6B7889">Ainda não</text>
+
+              <path marker-end="url(#return-arrow)" d="M150 1890H110V1736H600" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <path marker-end="url(#arrow)" d="M920 1968V2012" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <text font-weight="700" text-anchor="start" x="949" y="1997" font-size="20" fill="#097E87">Sim</text>
+
+              <g id="utilizar-producao">
+
+                  <rect rx="8" x="600" width="640" y="2012" stroke-width="1.7" fill="#EBF6F0" stroke="#287953" height="88"></rect>
+
+                  <text font-weight="700" text-anchor="middle" x="920" y="2045" font-size="25" fill="#18344F">Acessar os serviços em
+        produção</text>
+
+                  <text font-weight="400" text-anchor="middle" x="920" y="2076" font-size="21" fill="#496077">Utilizar a credencial
+        após a aprovação do Ministério da Saúde.</text>
+
+    
+          </g>
+
+              <path marker-end="url(#arrow)" d="M920 2100V2144" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
+
+              <rect rx="25" x="750" width="340" y="2144" stroke-width="1.7" fill="#287953" stroke="none" height="50"></rect>
+
+              <text font-weight="700" text-anchor="middle" x="920" y="2177" font-size="23" fill="#FFFFFF">Integração
+      concluída</text>
+
+              <rect rx="12" x="56" width="1488" y="2240" stroke-width="1.7" fill="#EDF2F8" stroke="none" height="142"></rect>
+
+              <text font-weight="700" text-anchor="start" x="84" y="2275" font-size="17" fill="#4E6680">ORIENTAÇÕES E
+      SUPORTE</text>
+
+              <text font-weight="700" text-anchor="start" x="84" y="2311" font-size="22" fill="#18344F">Manual de apoio para
+      solicitação de credenciais</text>
+
+              <text font-weight="400" text-anchor="start" x="84" y="2342" font-size="20" fill="#496077">Disponível no Portal de
+      Serviços do DATASUS.</text>
+
+              <a rel="noopener noreferrer" xmlns:xlink="http://www.w3.org/1999/xlink" href="https://webatendimento.saude.gov.br/faq/rnds" xlink:href="https://webatendimento.saude.gov.br/faq/rnds" aria-label="Abrir a Central de Atendimento RNDS" target="_blank">
+
+      <title>Abrir a Central de Atendimento RNDS</title>
+      <text font-weight="700" text-anchor="start" x="810" y="2311" font-size="22" fill="#1865AC" class="link-text">Central de Atendimento RNDS</text>
+      <text font-weight="400" text-anchor="start" x="810" y="2342" font-size="20" fill="#1865AC" class="link-text">https://webatendimento.saude.gov.br/faq/rnds</text>
+      <g stroke-linejoin="round" stroke-width="1.8" fill="none" stroke="#1865AC" stroke-linecap="round">
+        <path d="M1477 2294h10v10m0-10L1474 2307"></path>
+        <path d="M1472 2298h-3v15h15v-3"></path>
+      </g>
+    
+          </a>
+
+  
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="pt-BR/integracao.html">web</a>
         </td>
         <td>
@@ -925,12 +1617,6 @@ envioDocumento.png          <br/>
         <td>
 estabelecimentosFilhos.png          <br/>
           <img src="estabelecimentosFilhos.png" alt="estabelecimentosFilhos.png" width="600px" height="auto"/>
-        </td>
-      </tr>
-      <tr>
-        <td>
-fluxoIntegracao.png          <br/>
-          <img src="fluxoIntegracao.png" alt="fluxoIntegracao.png" width="600px" height="auto"/>
         </td>
       </tr>
       <tr>

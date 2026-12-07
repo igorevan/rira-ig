@@ -12,10 +12,9 @@
   </p>
 
   <div>
-    <iframe width="640px" height="480px" src="https://forms.cloud.microsoft/r/0Zd3BXKvXe?embed=true" frameborder="0"
-      marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh"
-      allowfullscreen="allowfullscreen" webkitallowfullscreen="webkitallowfullscreen"
-      mozallowfullscreen="mozallowfullscreen" msallowfullscreen="msallowfullscreen">
+    <iframe src="https://forms.cloud.microsoft/r/0Zd3BXKvXe?embed=true" title="Formulário de feedback"
+      style="display: block; width: 100%; max-width: none; height: 1000px; border: 0;"
+      allowfullscreen="allowfullscreen">
     </iframe>
   </div>
 
