@@ -27,6 +27,7 @@
   	<!-- Placeholder for child template CSS declarations -->
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -42,7 +43,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -159,6 +160,10 @@
       </li>
     </ul>
   </li>
+
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
+  </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
 
@@ -259,7 +264,7 @@
       <td style="text-align: right;border-left-style: hidden" title="Ative isto para ver as alterações desde a última versão oficial.">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Destacar alterações no texto?</label>
   
-        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
   
       </span>
       </td>
@@ -153149,8 +153154,8 @@
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.rira.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-07 11:13:00 -0300">
-    2026-12-07
+  <span title="2026-12-09 15:24:00 -0300">
+    2026-12-09
   </span>
 
           <br/>

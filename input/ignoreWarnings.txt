@@ -42,3 +42,6 @@ An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xh
 
 # Erros relacionados ao template
 %globals-table.xhtml%
+
+# Relacionado às documentações dentro do IG
+%is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)%

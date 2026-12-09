@@ -57,7 +57,7 @@
         <li>
 This material derives from the HL7 Terminology (THO). THO is copyright &copy;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see:           <a href="https://terminology.hl7.org/license.html">https://terminology.hl7.org/license.html</a>
           <div id="ipp_1" data-fhir="generated">
-             <button onClick="var t = document.getElementById('ipp_1'); var s = document.getElementById('ipp2_1'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+             <button data-fhir-target="ipp_1" data-fhir-action="show-usage" data-fhir-source="ipp2_1" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_1">
 
@@ -98,7 +98,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
           Pacote br.gov.saude.rira.fhir#1.0.0 baseado em FHIR 4.0.1.
           Gerado 
   
-    2026-12-07
+    2026-12-09
   
 
           
@@ -125,94 +125,6 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
              
                 Creative Commons 0
          (        <a href="pt-BR/searchform.html">src</a>
-)
-      </li>
-      <li>
-  // 3c5954c0-bf26-4372-87f4-94e70abe9c0c
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctBRAgendamentoRegulacaoAssistencialMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="pt-BR/StructureDefinition-BRAgendamentoRegulacaoAssistencial-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // 3c5954c0-bf26-4372-87f4-94e70abe9c0c
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctBRProblemaDiagnosticoMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="pt-BR/StructureDefinition-BRProblemaDiagnostico-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // 3c5954c0-bf26-4372-87f4-94e70abe9c0c
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctBRRegulacaoAssistencialMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="pt-BR/StructureDefinition-BRRegulacaoAssistencial-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // 3c5954c0-bf26-4372-87f4-94e70abe9c0c
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctBRRequisicaoRegulacaoAssistencialMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="pt-BR/StructureDefinition-BRRequisicaoRegulacaoAssistencial-mappings.html">src</a>
 )
       </li>
       <li>
@@ -334,6 +246,20 @@ More than 20 uses of &copy;, &reg;, (R), (TM) or (C) on pt-BR/CodeSystem-BRCBHPM
           <a href="pt-BR/Bundle-example-rira-anterior-2025-com-ciap.change.history.html">web</a>
         </td>
         <td>
+          <a href="https://fhir.saude.gov.br/">fhir.saude.gov.br</a>
+        </td>
+        <td>
+
+              <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
+
+  
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="pt-BR/Bundle-example-rira-anterior-2025-com-ciap.change.history.html">web</a>
+        </td>
+        <td>
           <a href="http://www.saude.gov.br">www.saude.gov.br</a>
         </td>
         <td>
@@ -346,8 +272,8 @@ More than 20 uses of &copy;, &reg;, (R), (TM) or (C) on pt-BR/CodeSystem-BRCBHPM
           Pacote br.gov.saude.rira.fhir#1.0.0 baseado em           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Gerado 
-            <span title="2026-12-07 11:13:00 -0300">
-    2026-12-07
+            <span title="2026-12-09 15:24:00 -0300">
+    2026-12-09
   </span>
 
 
@@ -424,7 +350,7 @@ This is a metadata field from           <a href="http://wiki.ihe.net/index.php?t
           <a href="http://wiki.siframework.org/CQF" title="Quality Improvement and Clinical Knowledge (QUICK)">Quality Improvement and Clinical Knowledge (QUICK)</a>
           <a name="quick"> </a>
           <span style="float: right">
-<a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a>          </span>
+<a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a>          </span>
         </td>
       </tr>
       <tr>
