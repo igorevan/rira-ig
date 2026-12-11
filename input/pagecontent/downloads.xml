@@ -1,47 +1,186 @@
 <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://hl7.org/fhir ../../input-cache/schemas/R4/fhir-single.xsd">
-	{% assign excludexml = site.data.info.excludexml | downcase | slice: 0 %} {% assign excludejson =
-	site.data.info.excludejson | downcase | slice: 0 %} {% assign excludettl =
-	site.data.info.excludettl | downcase | slice: 0 %}
+	{% assign excludexml = site.data.info.excludexml | downcase | slice: 0 %}
+	{% assign excludejson = site.data.info.excludejson | downcase | slice: 0 %}
+	{% assign excludettl = site.data.info.excludettl | downcase | slice: 0 %}
 
-	<!-- <p>
-		Baixe todo o Guia de Implementação <a href="../full-ig.zip">aqui</a>
-	</p> -->
+	<p>
+		Os arquivos desta página permitem utilizar as especificações deste Guia de Implementação
+		(IG) no desenvolvimento e nos testes de sistemas integrados à RNDS. Além da consulta às
+		páginas do guia, os artefatos computacionais permitem que ferramentas interpretem os
+		perfis, as terminologias e as restrições publicadas, contribuindo para a padronização
+		e para a identificação de inconsistências antes do envio dos dados.
+	</p>
 
-	<table>
+	<a name="artefatos"> </a>
+	<h3>Arquivos disponíveis</h3>
+
+	<table class="grid" style="width: 100%;">
+		<!-- <caption>Definições e exemplos desta publicação</caption> -->
+		<thead>
+			<tr style="background-color: #538ce9;">
+				<th>Conteúdo</th>
+				<th>Finalidade</th>
+				<th>Downloads</th>
+			</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<th>Artifact Definitions</th> {% unless excludexml == 'y' %}
+				<th scope="row">Definições dos artefatos FHIR</th>
 				<td>
-					<a href="../definitions.xml.zip">XML</a>
-				</td> {% endunless %} {% unless
-				excludejson == 'y' %}
+					Recursos de conformidade publicados neste IG, como perfis e extensões
+					(<code>StructureDefinition</code>), sistemas de códigos (<code>CodeSystem</code>)
+					e conjuntos de valores (<code>ValueSet</code>), conforme os artefatos disponíveis.
+					Utilize-os para consultar e processar as regras computacionais do modelo.
+				</td>
 				<td>
-					<a href="../definitions.json.zip">JSON</a>
-				</td> {% endunless %} {% unless
-				excludettl == 'y' %}
-				<td>
-					<a href="../definitions.ttl.zip">Turtle</a>
-				</td> {% endunless %}
+					<ul style="margin-bottom: 0;">
+						{% unless excludexml == 'y' %}
+						<li><a href="../definitions.xml.zip">Definições em XML (.zip)</a></li>
+						{% endunless %}
+						{% unless excludejson == 'y' %}
+						<li><a href="../definitions.json.zip">Definições em JSON (.zip)</a></li>
+						{% endunless %}
+						{% unless excludettl == 'y' %}
+						<li><a href="../definitions.ttl.zip">Definições em Turtle/RDF (.zip)</a></li>
+						{% endunless %}
+					</ul>
+				</td>
 			</tr>
 			<tr>
-				<th>Examples</th> {% unless excludexml == 'y' %}
+				<th scope="row">Exemplos</th>
 				<td>
-					<a href="../examples.xml.zip">XML</a>
-				</td> {% endunless %} {% unless excludejson
-				== 'y' %}
+					Instâncias de recursos FHIR que ilustram o preenchimento e a organização
+					das informações nos cenários apresentados pelo guia. Utilize-as como
+					referência para compreender o modelo e preparar testes de integração.
+				</td>
 				<td>
-					<a href="../examples.json.zip">JSON</a>
-				</td> {% endunless %} {% unless excludettl
-				== 'y' %}
-				<td>
-					<a href="../examples.ttl.zip">Turtle</a>
-				</td> {% endunless %}
+					<ul style="margin-bottom: 0;">
+						{% unless excludexml == 'y' %}
+						<li><a href="../examples.xml.zip">Exemplos em XML (.zip)</a></li>
+						{% endunless %}
+						{% unless excludejson == 'y' %}
+						<li><a href="../examples.json.zip">Exemplos em JSON (.zip)</a></li>
+						{% endunless %}
+						{% unless excludettl == 'y' %}
+						<li><a href="../examples.ttl.zip">Exemplos em Turtle/RDF (.zip)</a></li>
+						{% endunless %}
+					</ul>
+				</td>
 			</tr>
 		</tbody>
 	</table>
 
+	<a name="package"> </a>
+	<h3>Package FHIR</h3>
+
+	<div style="background-color: #eef5ff; border-left: 5px solid #538ce9; padding: 14px 18px; margin: 16px 0;">
+		<p style="margin-top: 0;">
+			<strong>Download para uso em ferramentas FHIR:</strong>
+			<a href="../package.tgz"><code>package.tgz</code></a>
+		</p>
+		<p style="margin-bottom: 0;">
+			A package reúne os artefatos computacionais do guia em um pacote padronizado,
+			com recursos em JSON e metadados de identificação, versão e dependências no
+			arquivo <code>package/package.json</code>. É a opção recomendada para carregar
+			as definições deste IG em validadores e outras ferramentas compatíveis com
+			pacotes FHIR.
+		</p>
+	</div>
+
 	<p>
-		<b>Package</b> <a href="../package.tgz"><code>package.tgz</code></a>
+		Os arquivos <code>definitions.*.zip</code> permitem acessar as definições separadamente.
+		A <code>package.tgz</code> acrescenta a organização e os metadados esperados pelas
+		ferramentas de pacotes FHIR. Ela segue o formato de empacotamento NPM utilizado pelo
+		ecossistema FHIR; seu conteúdo é uma especificação computacional, sem necessidade
+		de executar uma aplicação Node.js.
+	</p>
+
+	<a name="validacao-local"> </a>
+	<h3>Como utilizar a package no FHIR Validator</h3>
+
+	<p>
+		O HL7 FHIR Validator permite verificar recursos contra a especificação FHIR e os
+		perfis aplicáveis, incluindo cardinalidades, tipos de dados, restrições e vínculos
+		com terminologias. Para iniciar:
+	</p>
+
+	<ol>
+		<li>
+			Instale uma versão do Java compatível com o validador e obtenha o
+			<a href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest">HL7 FHIR Validator</a>
+			(arquivo <code>validator_cli.jar</code>).
+		</li>
+		<li>
+			Baixe a <a href="../package.tgz">package deste IG</a> e mantenha o arquivo
+			<code>.tgz</code> sem descompactar para utilizá-lo no comando abaixo.
+		</li>
+		<li>
+			Salve o recurso ou documento que deseja validar em um arquivo, por exemplo,
+			<code>documento.json</code>. O validador também aceita recursos em XML.
+		</li>
+		<li>
+			No terminal, execute o comando a seguir, ajustando os caminhos dos arquivos.
+			O exemplo considera os três arquivos na mesma pasta e utiliza FHIR R4
+			(Versão <code>4.0.1</code>).
+		</li>
+	</ol>
+
+	<pre
+		style="overflow-x: auto; padding: 12px;"><code>java -jar validator_cli.jar documento.json -version 4.0.1 -ig package.tgz</code></pre>
+
+	<p>
+		O parâmetro <code>-ig</code> carrega as definições do pacote. Os perfis declarados
+		em <code>meta.profile</code> dos recursos são utilizados na validação quando suas
+		definições estão disponíveis.
+	</p>
+
+	<p>
+		O arquivo local pode ser utilizado mesmo sem que esta package esteja disponível em
+		um registro de pacotes. Contudo, o validador pode precisar de acesso à rede para
+		obter a especificação base, resolver dependências e consultar terminologias.
+	</p>
+
+	<a name="orientacoes"> </a>
+	<h3>Orientações para desenvolvimento e testes</h3>
+
+	<ul>
+		<li>
+			<strong>Controle as versões:</strong> utilize o guia e a package correspondentes
+			à versão adotada na integração. Registre a versão do IG, da package, do validador
+			e das dependências para permitir a reprodução dos testes.
+		</li>
+		<li>
+			<strong>Adapte os exemplos ao cenário:</strong> revise identificadores, códigos,
+			datas e referências entre recursos. Os exemplos ilustram situações específicas
+			e não substituem as regras e orientações do guia.
+		</li>
+		<li>
+			<strong>Preserve as definições oficiais:</strong> não altere perfis, cardinalidades
+			ou terminologias locais apenas para eliminar mensagens do validador. Corrija
+			os dados ou a configuração e investigue eventuais divergências com a especificação.
+		</li>
+		<li>
+			<strong>Analise o resultado completo:</strong> corrija os erros e avalie os avisos.
+			Mensagens de perfil não encontrado, dependência ausente ou falha na consulta de
+			terminologias indicam que parte da verificação pode não ter sido concluída.
+		</li>
+	</ul>
+
+	<div style="background-color: #fff8e6; border-left: 5px solid #e0a800; padding: 14px 18px; margin: 16px 0;">
+		<p style="margin: 0;">
+			<strong>Atenção:</strong> a validação local verifica as regras computacionais
+			disponíveis e não garante, isoladamente, a aceitação do documento pela RNDS.
+			Também devem ser atendidas as regras negociais, as orientações do modelo e os
+			requisitos de credenciamento, autenticação e integração aplicáveis. A validação
+			complementa os testes no ambiente de homologação e a leitura integral do guia.
+		</p>
+	</div>
+
+	<p>
+		<strong>Referências:</strong>
+		<a href="https://hl7.org/fhir/R4/validation.html">Validação de recursos FHIR</a>,
+		<a href="https://hl7.org/fhir/uv/shc-vaccination/en/profiles.html">Exemplo HL7 de validação com package local</a>
+		e <a href="https://hl7.org/fhir/packages.html">Especificação de pacotes FHIR</a>.
 	</p>
 </div>
