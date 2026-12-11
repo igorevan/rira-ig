@@ -1,7 +1,7 @@
 {
   "version" : "1.0.0",
   "fhirVersion" : ["4.0.1"],
-  "date" : "20261211092626",
+  "date" : "20261211165355",
   "name" : "br.gov.saude.rira.fhir",
   "jurisdiction" : "urn:iso:std:iso:3166#BR"
 }

@@ -1,17 +1,17 @@
 RIRARNDSIG : Validation Results
 =========================================
 
-err = 25, warn = 157, info = 72, broken links = 0
+err = 11, warn = 157, info = 58, broken links = 0
 $--
 Generated $--. FHIR version $-- for br.gov.saude.rira.fhir#$-- (canonical = http://fhir.saude.gov.br/rira)
  Build Errors : 0 / 12 / 0
- /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_com_ciap_sucesso : 3 / 3 / 4
- /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_com_cid_sucesso : 3 / 3 / 4
- /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_sem_cid : 5 / 3 / 4
- /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_sem_cid_ciap_sucesso : 3 / 3 / 4
- /home/igor/rira-ig/input/examples/exemplo_RIRA_pendente_com_ciap_sucesso : 3 / 3 / 4
- /home/igor/rira-ig/input/examples/exemplo_RIRA_posterior_2025_com_ciap_sucesso : 3 / 3 / 4
- /home/igor/rira-ig/input/examples/exemplo_RIRA_posterior_2025_com_cid_sucesso : 3 / 3 / 4
+ /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_com_ciap_sucesso : 1 / 3 / 2
+ /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_com_cid_sucesso : 1 / 3 / 2
+ /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_sem_cid : 3 / 3 / 2
+ /home/igor/rira-ig/input/examples/exemplo_RIRA_anterior_2025_sem_cid_ciap_sucesso : 1 / 3 / 2
+ /home/igor/rira-ig/input/examples/exemplo_RIRA_pendente_com_ciap_sucesso : 1 / 3 / 2
+ /home/igor/rira-ig/input/examples/exemplo_RIRA_posterior_2025_com_ciap_sucesso : 1 / 3 / 2
+ /home/igor/rira-ig/input/examples/exemplo_RIRA_posterior_2025_com_cid_sucesso : 1 / 3 / 2
  /home/igor/rira-ig/input/myig : 0 / 0 / 2
  /home/igor/rira-ig/input/resources/CodeSystem-BRCBHPMTUSS : 0 / 1 / 1
  /home/igor/rira-ig/input/resources/CodeSystem-BRCBO : 0 / 1 / 3
@@ -71,10 +71,6 @@ WARNING: Bundle/example-rira-anterior-2025-com-ciap: Bundle.entry[0].resource.su
 WARNING: Bundle/example-rira-anterior-2025-com-ciap: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 WARNING: Bundle/example-rira-anterior-2025-com-ciap: Bundle.entry[0].resource.event[0].detail[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 ERROR: Bundle/example-rira-anterior-2025-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível resolver a referência de perfil 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
-ERROR: Bundle/example-rira-anterior-2025-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-2 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0, http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-anterior-2025-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Detalhes para urn:uuid:transient-2 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial|1.0.0
-ERROR: Bundle/example-rira-anterior-2025-com-ciap: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-anterior-2025-com-ciap: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial|1.0.0
 
 
 == input/examples/exemplo_RIRA_anterior_2025_com_cid_sucesso.json ==
@@ -83,10 +79,6 @@ WARNING: Bundle/example-rira-anterior-2025-com-cid: Bundle.entry[0].resource.sub
 WARNING: Bundle/example-rira-anterior-2025-com-cid: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 WARNING: Bundle/example-rira-anterior-2025-com-cid: Bundle.entry[0].resource.event[0].detail[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 ERROR: Bundle/example-rira-anterior-2025-com-cid: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível resolver a referência de perfil 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
-ERROR: Bundle/example-rira-anterior-2025-com-cid: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-2 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0, http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-anterior-2025-com-cid: Bundle.entry[0].resource.event[0].detail[1]: Detalhes para urn:uuid:transient-2 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial|1.0.0
-ERROR: Bundle/example-rira-anterior-2025-com-cid: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-anterior-2025-com-cid: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial|1.0.0
 
 
 == input/examples/exemplo_RIRA_anterior_2025_sem_cid.json ==
@@ -96,10 +88,6 @@ ERROR: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource.date:
 WARNING: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 WARNING: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource.event[0].detail[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 ERROR: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível resolver a referência de perfil 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
-ERROR: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial, http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
-INFORMATION: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource.event[0].detail[1]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial|1.0.0
-ERROR: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial|1.0.0
 ERROR: Bundle/example-rira-anterior-2025-sem-cid: Bundle.entry[0].resource: A restrição falhou: ident-4
 
 
@@ -109,10 +97,6 @@ WARNING: Bundle/example-rira-anterior-2025-sem-cid-ciap: Bundle.entry[0].resourc
 WARNING: Bundle/example-rira-anterior-2025-sem-cid-ciap: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 WARNING: Bundle/example-rira-anterior-2025-sem-cid-ciap: Bundle.entry[0].resource.event[0].detail[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 ERROR: Bundle/example-rira-anterior-2025-sem-cid-ciap: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível resolver a referência de perfil 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
-ERROR: Bundle/example-rira-anterior-2025-sem-cid-ciap: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-2 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0, http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-anterior-2025-sem-cid-ciap: Bundle.entry[0].resource.event[0].detail[1]: Detalhes para urn:uuid:transient-2 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial|1.0.0
-ERROR: Bundle/example-rira-anterior-2025-sem-cid-ciap: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-anterior-2025-sem-cid-ciap: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial|1.0.0
 
 
 == input/examples/exemplo_RIRA_pendente_com_ciap_sucesso.json ==
@@ -121,10 +105,6 @@ WARNING: Bundle/example-rira-pendente-com-ciap: Bundle.entry[0].resource.subject
 WARNING: Bundle/example-rira-pendente-com-ciap: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 WARNING: Bundle/example-rira-pendente-com-ciap: Bundle.entry[0].resource.event[0].detail[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 ERROR: Bundle/example-rira-pendente-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível resolver a referência de perfil 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
-ERROR: Bundle/example-rira-pendente-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-2 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0, http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-pendente-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Detalhes para urn:uuid:transient-2 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial|1.0.0
-ERROR: Bundle/example-rira-pendente-com-ciap: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-pendente-com-ciap: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial|1.0.0
 
 
 == input/examples/exemplo_RIRA_posterior_2025_com_ciap_sucesso.json ==
@@ -133,10 +113,6 @@ WARNING: Bundle/example-rira-posterior-2025-com-ciap: Bundle.entry[0].resource.s
 WARNING: Bundle/example-rira-posterior-2025-com-ciap: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 WARNING: Bundle/example-rira-posterior-2025-com-ciap: Bundle.entry[0].resource.event[0].detail[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 ERROR: Bundle/example-rira-posterior-2025-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível resolver a referência de perfil 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
-ERROR: Bundle/example-rira-posterior-2025-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-2 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0, http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-posterior-2025-com-ciap: Bundle.entry[0].resource.event[0].detail[1]: Detalhes para urn:uuid:transient-2 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial|1.0.0
-ERROR: Bundle/example-rira-posterior-2025-com-ciap: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-posterior-2025-com-ciap: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial|1.0.0
 
 
 == input/examples/exemplo_RIRA_posterior_2025_com_cid_sucesso.json ==
@@ -145,10 +121,6 @@ WARNING: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.su
 WARNING: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 WARNING: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.event[0].detail[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
 ERROR: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível resolver a referência de perfil 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
-ERROR: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.event[0].detail[1]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-2 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0, http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.event[0].detail[1]: Detalhes para urn:uuid:transient-2 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRequisicaoRegulacaoAssistencial|1.0.0
-ERROR: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.section[0].entry[0]: Não foi possível encontrar uma correspondência de perfil para urn:uuid:transient-1 entre as opções: http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial
-INFORMATION: Bundle/example-rira-posterior-2025-com-cid: Bundle.entry[0].resource.section[0].entry[0]: Detalhes para urn:uuid:transient-1 que correspondem ao perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAgendamentoRegulacaoAssistencial|1.0.0
 
 
 == input/myig.xml ==

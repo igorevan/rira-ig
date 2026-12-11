@@ -9,7 +9,7 @@
   "timestamp": "2024-11-18T12:14:01-03:00",
   "entry": [
     {
-      "fullUrl": "urn:uuid:transient-0",
+      "fullUrl": "urn:uuid:c1256970-5464-403d-99f9-f1ef1d1f81ea",
       "resource": {
         "resourceType": "Composition",
         "id": "c1256970-5464-403d-99f9-f1ef1d1f81ea",
@@ -76,7 +76,7 @@
                 }
               },
               {
-                "reference": "urn:uuid:transient-2"
+                "reference": "urn:uuid:f31735b9-660a-44f6-a223-fa8b820c49be"
               }
             ]
           }
@@ -85,7 +85,7 @@
           {
             "entry": [
               {
-                "reference": "urn:uuid:transient-1"
+                "reference": "urn:uuid:204fa5df-b40b-4aa3-a579-50e8a8f719e5"
               }
             ]
           }
@@ -93,7 +93,7 @@
       }
     },
     {
-      "fullUrl": "urn:uuid:transient-1",
+      "fullUrl": "urn:uuid:204fa5df-b40b-4aa3-a579-50e8a8f719e5",
       "resource": {
         "resourceType": "Appointment",
         "meta": {
@@ -142,13 +142,13 @@
         },
         "reasonReference": [
           {
-            "reference": "urn:uuid:transient-3"
+            "reference": "urn:uuid:b8e47168-d5d3-4ce2-af84-dca5f8070f27"
           }
         ],
         "created": "2024-03-02T14:18:43-03:00",
         "basedOn": [
           {
-            "reference": "urn:uuid:transient-2"
+            "reference": "urn:uuid:f31735b9-660a-44f6-a223-fa8b820c49be"
           }
         ],
         "participant": [
@@ -175,7 +175,7 @@
       }
     },
     {
-      "fullUrl": "urn:uuid:transient-2",
+      "fullUrl": "urn:uuid:f31735b9-660a-44f6-a223-fa8b820c49be",
       "resource": {
         "resourceType": "ServiceRequest",
         "meta": {
@@ -227,13 +227,13 @@
         },
         "reasonReference": [
           {
-            "reference": "urn:uuid:transient-3"
+            "reference": "urn:uuid:b8e47168-d5d3-4ce2-af84-dca5f8070f27"
           }
         ]
       }
     },
     {
-      "fullUrl": "urn:uuid:transient-3",
+      "fullUrl": "urn:uuid:b8e47168-d5d3-4ce2-af84-dca5f8070f27",
       "resource": {
         "resourceType": "Condition",
         "meta": {

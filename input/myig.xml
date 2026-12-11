@@ -51,6 +51,14 @@
     <version value="5.1.0" />
   </dependsOn> -->
   <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-narrative" />
+      </extension>
+      <extension url="value">
+        <valueString value="Bundle/*" />
+      </extension>
+    </extension>
     <resource>
       <reference>
         <reference value="Bundle/example-rira-anterior-2025-com-ciap" />

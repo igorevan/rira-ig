@@ -23,8 +23,6 @@ Binding http://www.saude.gov.br/fhir/r4/ValueSet/BRStatusAgendamentoRegulacaoAss
 The slice definition for Composition.event has a maximum of 1 but the slices add up to a maximum of 7. Check that this is what is intended
 %http://hl7.org/fhir/StructureDefinition/regex%
 %have an OID assigned%
-%correspondem ao perfil%
-%Não foi possível encontrar uma correspondência de perfil%
 
 # Outros erros
 The Implementation Guide contains no examples for this profile

@@ -9,7 +9,7 @@
   "timestamp": "2024-11-18T12:14:01-03:00",
   "entry": [
     {
-      "fullUrl": "urn:uuid:transient-0",
+      "fullUrl": "urn:uuid:c1256970-5464-403d-99f9-f1ef1d1f81ea",
       "resource": {
         "resourceType": "Composition",
         "id": "c1256970-5464-403d-99f9-f1ef1d1f81ea",
@@ -76,7 +76,7 @@
                 }
               },
               {
-                "reference": "urn:uuid:transient-2"
+                "reference": "urn:uuid:d457af6e-fdca-4fe2-9075-614483c334b3"
               }
             ]
           }
@@ -85,7 +85,7 @@
           {
             "entry": [
               {
-                "reference": "urn:uuid:transient-1"
+                "reference": "urn:uuid:764063e7-11d2-49f8-b450-d43b07a5771b"
               }
             ]
           }
@@ -93,7 +93,7 @@
       }
     },
     {
-      "fullUrl": "urn:uuid:transient-1",
+      "fullUrl": "urn:uuid:764063e7-11d2-49f8-b450-d43b07a5771b",
       "resource": {
         "resourceType": "Appointment",
         "meta": {
@@ -143,7 +143,7 @@
         "created": "2024-03-02T14:18:43-03:00",
         "basedOn": [
           {
-            "reference": "urn:uuid:transient-2"
+            "reference": "urn:uuid:d457af6e-fdca-4fe2-9075-614483c334b3"
           }
         ],
         "participant": [
@@ -170,7 +170,7 @@
       }
     },
     {
-      "fullUrl": "urn:uuid:transient-2",
+      "fullUrl": "urn:uuid:d457af6e-fdca-4fe2-9075-614483c334b3",
       "resource": {
         "resourceType": "ServiceRequest",
         "meta": {
